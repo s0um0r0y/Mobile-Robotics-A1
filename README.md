@@ -1,4 +1,4 @@
-# Mobile robotics Monsoon 2025 - Assignment 1
+# Mobile robotics Monsoon 2026 - Assignment 1
 
 ![image](./assets/q1_data/output/1776460386.414835930.jpg)
 - Q1 P1
